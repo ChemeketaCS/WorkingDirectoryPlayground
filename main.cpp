@@ -17,9 +17,11 @@ int main()
 
   if (!inputFile) {
     cout << format("Could not find the file \"{}\"", fname);
+    return 1;
   }
 
   string firstLine;
   getline(inputFile, firstLine);
   cout << "The first line is:" << endl << firstLine << endl;
 }
+
